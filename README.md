@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Harish</h1>
+<h1 align="center">Hello, I'm Harish👋</h1>
 <h3 align="center">A passionate frontend developer from India</h3>
 <img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
 
